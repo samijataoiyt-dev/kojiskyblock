@@ -1,0 +1,93 @@
+name: KojiSkyblock
+version: '1.3'
+main: koji.skyblock.Skyblock
+prefix: KojiSB
+authors: [ Koji ]
+description: Skyblock Reimagined!
+softdepend: [ PlaceholderAPI, Citizens, ViaVersion ]
+depend: [ ProtocolLib, Vault, KojiDevKit ]
+api-version: 1.13
+commands:
+  ci:
+    description: 'Opens custom items menu'
+    permission: 'koji.skyblock.ci'
+  ksbreload:
+    description: 'Reloads stuff like menus'
+    permission: 'koji.skyblock.reload'
+  petgive:
+    description: 'Gives the player a pet'
+    permission: 'koji.skyblock.pet.give'
+  pet:
+    description: 'Opens the pet menu'
+    permission: 'koji.skyblock.pet'
+    aliases: [ pets, petsmenu, petmenu ]
+  petsetlevel:
+    description: "Sets a pet's level"
+    permission: 'koji.skyblock.pet.setlevel'
+  petskin:
+    description: 'Gives the player a pet skin'
+    permission: 'koji.skyblock.pet.skin'
+  enchants:
+    description: 'Adds or gets an enchant to/from the item being held'
+    permission: 'koji.skyblock.enchants'
+  attribute:
+    description: 'Sets an attribute of the player'
+    permission: 'koji.skyblock.attribute'
+  pickupstash:
+    description: 'Picks up items from the item stash'
+    permission: 'koji.skyblock.pickupstash'
+  clearstash:
+    description: 'Clears your item stash'
+    permission: 'koji.skyblock.clearstash'
+  reforge:
+    description: 'Opens menu to reforge an item'
+    permission: 'koji.skyblock.reforge'
+  addstat:
+    description: 'Add stats to an item'
+    permission: 'koji.skyblock.addstat'
+  itembuilder:
+    description: 'Opens menu to build a KSB item from scratch'
+    permission: 'koji.skyblock.itembuilder'
+  resetdata:
+    description: 'Reset the player data of a player'
+    permission: 'koji.skyblock.resetdata'
+  setrarity:
+    description: 'Sets the rarity of an item'
+    permission: 'koji.skyblock.setrarity'
+  resetfile:
+    description: "Resets a file in the KojiSkyblock directory to it's base form"
+    permission: 'koji.skyblock.resetfile'
+  gemstonegrinder:
+    description: 'Opens the gemstone grinder'
+    permission: 'koji.skyblock.gemstone.grinder'
+  dropitemalert:
+    description: 'Changes whether you get the alert for item drops or not'
+    permission: 'koji.skyblock.dropitemalert'
+  getsit:
+    description: 'Changes whether or not you receive the item pickup message'
+    permission: 'koji.skyblock.getsit'
+
+permissions:
+  koji.skyblock.pet:
+    default: true
+  koji.skyblock.pickupstash:
+    default: true
+  koji.skyblock.clearstash:
+    default: true
+  koji.skyblock.dropitemalert:
+    default: true
+  koji.skyblock.getsit:
+    default: true
+
+  koji.skyblock.itembuilder:
+    default: op
+  koji.skyblock.resetdata:
+    default: op
+
+  koji.skyblock.autopickup:
+    default: true
+
+  koji.skyblock.items.*:
+    default: true
+  koji.skyblock.enchants.*:
+    default: true

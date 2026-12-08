@@ -1,0 +1,74 @@
+language:
+   #Should be "KojiSkyblock_<put key here>.yml, and has to be located in the KojiSkyblock localization folder
+   key: en_US
+
+#-------------------------------------------------------------------------------------
+# If true, it resets the players stats to the base stats on join
+
+# If false, it sets the player stats to the MAX, which is why with it true,
+# it prevents players from re-logging and gaining back all stats to full
+
+# Having it false pairs well if you automatically send the player to spawn on join
+
+# example:
+#  true:
+#    on-join: Health = 100/1200, Mana = 100/600
+#  false:
+#    on-join: Health = 1200/1200, Mana = 600/600
+
+set-to-base-stats-on-join: false
+#-------------------------------------------------------------------------------------
+
+# setting this to true will make it so every item dropped can be seen by everyone
+drops-visible-to-everyone: false
+
+# setting this to true will make it so everyone can see the drops of a mob/block
+# instead of just the person who killed it/broke the block (assuming you have permission)
+drops-visible-to-user: false
+
+# settings this to false will make it so when enemies drop items they won't
+# go straight to the inventory
+auto-pickup: true
+
+# self-explanatory, if it's on you lose coins on death
+lose-coins-on-death:
+   enabled: true
+   # your coins will be multiplied by this amount, and that's how much you lose
+   # ex: 100 * 0.50 = 50, you lose 50 coins
+   amount: 0.50
+
+# Setting this to false will disable the function of some abilities, but will
+# greatly improve performance. Right click ability functions will still work,
+# but some abilities or enchants WILL NOT work
+enable-generic-events: true
+
+player-data:
+   # settings to false will use mySQL connection
+   # if the database syntax below is correct
+   file-storage: true
+
+   # Only used if file-storage is false and syntax is correct
+   database:
+      host: localhost # host of database
+      port: 3306 # 3306 is default port for mySQL
+      database: database # name of the database. A database server can contain multiple databases
+      username: username
+      password: password
+
+   # These are the base stats a player spawns with upon creation of their player data
+   # Add any stats you want (separate spaces with "_")
+   base-stats:
+      mana: 100.0
+      health: 100.0
+      crit_chance: 30.0
+      crit_damage: 50.0
+      speed: 100.0
+      health_regen: 100.0
+      speed_cap: 400.0 # Max is 500, values higher are unobtainable by Spigot
+
+   pets-visible-default: true
+   auto-pickup-message-default: true
+   has-item-drop-alert-default: true
+
+# Version (don't change this)
+version: 1.3

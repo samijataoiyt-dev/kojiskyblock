@@ -1,0 +1,578 @@
+gemstones:
+  enabled: true
+
+  unique-slots:
+    # Universal is coded in
+    combat:
+      id: COMBAT
+      color: '&c'
+      symbol: ⚔
+      gems:
+        - JASPER
+        - RUBY
+        - AMETHYST
+        - SAPPHIRE
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: RED_STAINED_GLASS_PANE
+    offensive:
+      id: OFFENSIVE
+      color: '&9'
+      symbol: ☠
+      gems:
+        - SAPPHIRE
+        - JASPER
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: BLUE_STAINED_GLASS_PANE
+    defensive:
+      id: DEFENSIVE
+      color: '&a'
+      symbol: ☤
+      gems:
+        - AMETHYST
+        - RUBY
+        - OPAL
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: LIME_STAINED_GLASS_PANE
+    mining:
+      id: MINING
+      color: '&5'
+      symbol: ✦
+      gems:
+        - JADE
+        - AMBER
+        - TOPAZ
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: PURPLE_STAINED_GLASS_PANE
+  cuts:
+    rough:
+      remove-cost: 1
+      lore:
+        - '&7Harvested from the plentiful'
+        - '&7gemstones veins in the &5Crystal'
+        - '&5Hollows&7.'
+        - ''
+        - '&7Some say that when &eharnessed'
+        - '&eproperly&7, it can give its'
+        - '&7owner extra %stat%&7.'
+      rarity: COMMON
+    flawed:
+      remove-cost: 100
+      lore:
+        - '&7A slightly better version of'
+        - '%type%&7, but it could still use'
+        - '&7some work.'
+        - ''
+        - '&7Some say that when &eharnessed'
+        - '&eproperly&7, it can give its'
+        - '&7owner extra %stat%&7.'
+      rarity: UNCOMMON
+    fine:
+      remove-cost: 10000
+      lore:
+        - '&7A type of %type% that has'
+        - '&7clearly been treated with care.'
+        - ''
+        - '&7Some say that when &eharnessed'
+        - '&eproperly&7, it can give its'
+        - '&7owner extra %stat%&7.'
+      rarity: RARE
+    flawless:
+      remove-cost: 100000
+      lore:
+        - '&7A near perfect version of'
+        - '%type%&7.'
+        - ''
+        - '&7Some say that when &eharnessed'
+        - '&eproperly&7, it can give its'
+        - '&7owner extra %stat%&7.'
+      rarity: EPIC
+    perfect:
+      remove-cost: 500000
+      lore:
+        - '&7A perfectly %color%refined %type%&7.'
+        - ''
+        - '&7Some say that when &eharnessed'
+        - '&eproperly&7, it can give its'
+        - '&7owner extra %stat%&7.'
+      rarity: LEGENDARY
+
+  # If id, stat, or symbol are missing (or invalid) it won't work.
+  # Also, for each quality of gem, there must be at least 1 rarity with a defined amount
+  variants:
+    amber:
+      id: AMBER
+      symbol: ⸕
+      color: '&6'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: ORANGE_STAINED_GLASS_PANE
+      stats:
+        type: mining_speed
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 4
+            uncommon: 8
+            rare: 12
+            epic: 16
+            legendary: 20
+            mythic: 24
+            divine: 28
+          flawed:
+            # The ITEM's rarity
+            common: 6
+            uncommon: 10
+            rare: 14
+            epic: 18
+            legendary: 24
+            mythic: 30
+            divine: 36
+          fine:
+            # The ITEM's rarity
+            common: 10
+            uncommon: 14
+            rare: 20
+            epic: 28
+            legendary: 36
+            mythic: 45
+            divine: 54
+          flawless:
+            # The ITEM's rarity
+            common: 14
+            uncommon: 20
+            rare: 30
+            epic: 44
+            legendary: 58
+            mythic: 75
+            divine: 92
+          perfect:
+            # The ITEM's rarity
+            common: 20
+            uncommon: 28
+            rare: 40
+            epic: 60
+            legendary: 80
+            mythic: 100
+            divine: 120
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZGExOTQzNmY2MTUxYTdiNjZkNjVlZDc2MjRhZGQ0MzI1Y2ZiYmMyZWVlODE1ZmNmNzZmNGMyOWRkZjA4Zjc1YiJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMTczYmNmYzM5ZWI4NWRmMTg0ODUzNTk4NTIxNDA2MGExYmQxYjNiYjQ3ZGVmZTQyMDE0NzZlZGMzMTY3MTc0NCJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGIxY2NlMjJkZTE5ZWQ2NzI3YWJjNWU2YzJkNTc4NjRjODcxYTQ0Yzk1NmJiZTJlYjM5NjAyNjliNjg2YjhiMyJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWRjZTYyZjcwYWMwNDZiODgxMTEzYzZjZjg2Mjk4NzcyNzc3NGUyNjU4ODU1MDFjOWEyNDViMTgwZGIwOGMwZCJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzdhZTIzNmNkZWMzZjJhNmY1MWVhZTE1ZTJjOGY2MjI4YjM0ZjEzN2RhMTU2OWZlYzllODAzZjljZDgxNzU5ZCJ9fX0='
+    topaz:
+      id: TOPAZ
+      symbol: ✧
+      color: '&e'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: YELLOW_STAINED_GLASS_PANE
+      stats:
+        type: pristine
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 0.4
+            uncommon: 0.4
+            rare: 0.4
+            epic: 0.4
+            legendary: 0.4
+            mythic: 0.4
+            divine: 0.5
+          flawed:
+            # The ITEM's rarity
+            common: 0.8
+            uncommon: 0.8
+            rare: 0.8
+            epic: 0.8
+            legendary: 0.8
+            mythic: 0.8
+            divine: 0.9
+          fine:
+            # The ITEM's rarity
+            common: 1.2
+            uncommon: 1.2
+            rare: 1.2
+            epic: 1.2
+            legendary: 1.2
+            mythic: 1.2
+            divine: 1.3
+          flawless:
+            # The ITEM's rarity
+            common: 1.6
+            uncommon: 1.6
+            rare: 1.6
+            epic: 1.6
+            legendary: 1.6
+            mythic: 1.6
+            divine: 1.8
+          perfect:
+            # The ITEM's rarity
+            common: 2
+            uncommon: 2
+            rare: 2
+            epic: 2
+            legendary: 2
+            mythic: 2
+            divine: 2.2
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZkOTYwNzIyZWMyOWM2NjcxNmFlNWNhOTdiOWI2YjI2Mjg5ODRlMWQ2ZjlkMjU5MmNkMDg5OTE0MjA2YTFiIn19fQ=='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjYzOTI3NzNkMTE0YmUzMGFlYjNjMDljOTBjYmU2OTFmZmVhY2ViMzk5YjUzMGZlNmZiNTNkZGMwY2VkMzcxNCJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTJjYjZlNTFjNDYxZTczNTk1MjZiZWE1ZTA2MjA5Y2RkZGU3YzY0NjlhODE5ZjM0MDVjZjBhMDM4YzE1OTUwMiJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDEwOTY0ZjNjNDc5YWQ3ZDlhZmFmNjhhNDJjYWI3YzEwN2QyZDg4NGY1NzVjYWUyZjA3MGVjNmY5MzViM2JlIn19fQ=='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2RhNmVjZGNiYzNmZTM1NWNhMDYxMTE5MmEzZmJkMzVkZDU2MzVkNWZjZGYzZmJjNzllZDJiYzFmNGEwMTdmZSJ9fX0='
+    sapphire:
+      id: SAPPHIRE
+      symbol: ✎
+      color: '&b'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: LIGHT_BLUE_STAINED_GLASS_PANE
+      stats:
+        type: mana
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 2
+            uncommon: 3
+            rare: 4
+            epic: 5
+            legendary: 6
+            mythic: 7
+          flawed:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 5
+            rare: 6
+            epic: 7
+            legendary: 8
+            mythic: 10
+          fine:
+            # The ITEM's rarity
+            common: 7
+            uncommon: 8
+            rare: 9
+            epic: 10
+            legendary: 11
+            mythic: 12
+          flawless:
+            # The ITEM's rarity
+            common: 10
+            uncommon: 11
+            rare: 12
+            epic: 14
+            legendary: 17
+            mythic: 20
+          perfect:
+            # The ITEM's rarity
+            common: 12
+            uncommon: 14
+            rare: 17
+            epic: 20
+            legendary: 24
+            mythic: 30
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvY2ZjZWJlNTRkYmMzNDVlYTdlMjIyMDZmNzAzZTZiMzNiZWZiZTk1YjZhOTE4YmQxNzU0Yjc2MTg4YmM2NWJiNSJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGEwYWY5OWU4ZDg3MDMxOTRhODQ3YTU1MjY4Y2Y1ZWY0YWM0ZWIzYjI0YzBlZDg2NTUxMzM5ZDEwYjY0NjUyOSJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzYxNjFkYWEzNTg5ZWM5YzgxODc0NTlhYzM2ZmQ0ZGQyNjQ2YzA0MDY3OGQzYmZhY2I3MmEyMjEwYzZjODAxYyJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTU3Y2ZhOWM3NWJhNTg0NjQ1ZWUyYWY2ZDk4NjdkNzY3ZGRlYTQ2NjdjZGZjNzJkYzEwNjFkZDE5NzVjYTdkMCJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOGU5M2ViYWNiNjBiNzE3OTMzNTVmZGUwZDRiYmE0M2E5YzVlYzA5YzNmMzg4OTdjNDhjMWY4NTc1MjNhMGEyOSJ9fX0='
+    amethyst:
+      id: AMETHYST
+      symbol: ❈
+      color: '&5'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: PURPLE_STAINED_GLASS_PANE
+      stats:
+        type: defense
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 1
+            uncommon: 2
+            rare: 3
+            epic: 4
+            legendary: 5
+            mythic: 7
+          flawed:
+            # The ITEM's rarity
+            common: 3
+            uncommon: 4
+            rare: 5
+            epic: 6
+            legendary: 8
+            mythic: 10
+          fine:
+            # The ITEM's rarity
+            common: 4
+            uncommon: 5
+            rare: 6
+            epic: 8
+            legendary: 10
+            mythic: 14
+          flawless:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 7
+            rare: 10
+            epic: 14
+            legendary: 18
+            mythic: 22
+          perfect:
+            # The ITEM's rarity
+            common: 6
+            uncommon: 9
+            rare: 13
+            epic: 18
+            legendary: 24
+            mythic: 30
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTQ5M2M2ZjU0MGM3MDAxZmVkOTdiMDdmNmI0Yzg5MTI4ZTNhN2MzNzU2M2FhMjIzZjBhY2NhMzE0ZjE3NTUxNSJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzFkYjU5MjYwODk1NTc4ZDM3ZTU5NTA1ODgwNjAyZGU5NDBiMDg4ZTVmZmY4ZGEzZTY1MjAxZDczOWM4NmU4NCJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2ExZWU1ZmZjZTA0ZWI3ZGE1OTJkNDI0MTRmZjM1ZTFiZjM4MTk0ZDZiODJlMzEwZGJjNjI2MWI0N2ZiOWM5MSJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDM2MjM1MjFjODExMWFkMjllOWRjZjdhY2M1NjA4NWE5YWIwN2RhNzMyZDE1MTg5NzZhZWU2MWQwYjNlM2JkNiJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDg4NmUwZjQxMTg1YjE4YTNhZmQ4OTQ4OGQyZWU0Y2FhMDczNTAwOTI0N2NjY2YwMzljZWQ2YWVkNzUyZmYxYSJ9fX0='
+    jasper:
+      id: JASPER
+      symbol: ❁
+      color: '&d'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: PINK_STAINED_GLASS_PANE
+      stats:
+        type: strength
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 1
+            uncommon: 1
+            rare: 1
+            epic: 2
+            legendary: 3
+            mythic: 4
+          flawed:
+            # The ITEM's rarity
+            common: 2
+            uncommon: 2
+            rare: 3
+            epic: 4
+            legendary: 4
+            mythic: 5
+          fine:
+            # The ITEM's rarity
+            common: 3
+            uncommon: 3
+            rare: 4
+            epic: 5
+            legendary: 6
+            mythic: 7
+          flawless:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 6
+            rare: 7
+            epic: 8
+            legendary: 10
+            mythic: 12
+          perfect:
+            # The ITEM's rarity
+            common: 6
+            uncommon: 7
+            rare: 9
+            epic: 11
+            legendary: 13
+            mythic: 16
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjNkMDY0ZWMxNTAxNzJkMDU4NDRjMTFhMTg2MTljMTQyMWJiZmIyZGRkMWRiYjg3Y2RjMTBlMjIyNTJiNzczYiJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTczNTExZTUwNGMzMTZiMTM5ZWRiMzVmZWJlNzNlZjU5MWMwZjQ1NWU4Y2FmOWVlMzUzYmMxMmI2YzE0YTkyMiJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFjMTVmNmZjZjJjZTk2M2VmNGNhNzFmMWE4Njg1YWRiOTdlYjc2OWUxZDExMTk0Y2JiZDJlOTY0YTg4OTc4YyJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZmY5OTNkM2E0M2Q0MDU5N2I0NzQ0ODU5NzYxNjBkMGNmNTJhYzY0ZDE1NzMwN2QzYjFjOTQxZGIyMjRkMGFjNiJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjYzZjk5MWI4ZTAzOGU0NmI4ZWQ3NjMyZjQ0Y2EyZTMwYzE1ZjQyOTc3MDcwYThjOGQ4NzI4ZTNmYzA0ZmM3YyJ9fX0='
+    ruby:
+      id: RUBY
+      symbol: ❤
+      color: '&c'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: RED_STAINED_GLASS_PANE
+      stats:
+        type: health
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 1
+            uncommon: 2
+            rare: 3
+            epic: 4
+            legendary: 5
+            mythic: 7
+          flawed:
+            # The ITEM's rarity
+            common: 3
+            uncommon: 4
+            rare: 5
+            epic: 6
+            legendary: 8
+            mythic: 10
+          fine:
+            # The ITEM's rarity
+            common: 4
+            uncommon: 5
+            rare: 6
+            epic: 8
+            legendary: 10
+            mythic: 14
+          flawless:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 7
+            rare: 10
+            epic: 14
+            legendary: 18
+            mythic: 22
+          perfect:
+            # The ITEM's rarity
+            common: 6
+            uncommon: 9
+            rare: 13
+            epic: 18
+            legendary: 24
+            mythic: 30
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDE1OWIwMzI0M2JlMThhMTRmM2VhZTc2M2M0NTY1Yzc4ZjFmMzM5YTg3NDJkMjZmZGU1NDFiZTU5YjdkZTA3In19fQ=='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNDZkODEwNjhjYmRmNGEzNjQyMzFhMjY0NTNkNmNkNjYwYTAwOTVmOWNkODc5NTMwN2M1YmU2Njc0Mjc3MTJlIn19fQ=='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZTY3Mjk1OTAyOGYyNzRiMzc5ZDQzMGYwNjhmMGYxNWE0Zjc5M2VhYzEyYWZiOTRhZTBiNGU1MGNmODk1ZGYwZiJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOTI2YTI0OGZiYmMwNmNmMDZlMmM5MjBlY2ExY2FjOGEyYzk2MTY0ZDMyNjA0OTRiZWQxNDJkNTUzMDI2Y2M2In19fQ=='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzliNmUwNDdkM2IyYmNhODVlOGNjNDllNTQ4MGY5Nzc0ZDhhMGVhZmU2ZGZhOTU1OTUzMDU5MDI4MzcxNTE0MiJ9fX0='
+    jade:
+      id: JADE
+      symbol: ☘
+      color: '&a'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: LIME_STAINED_GLASS_PANE
+      stats:
+        type: mining_fortune
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 2
+            uncommon: 4
+            rare: 6
+            epic: 8
+            legendary: 10
+            mythic: 12
+            divine: 14
+          flawed:
+            # The ITEM's rarity
+            common: 3
+            uncommon: 5
+            rare: 7
+            epic: 10
+            legendary: 14
+            mythic: 18
+            divine: 22
+          fine:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 7
+            rare: 10
+            epic: 15
+            legendary: 20
+            mythic: 25
+            divine: 30
+          flawless:
+            # The ITEM's rarity
+            common: 7
+            uncommon: 10
+            rare: 15
+            epic: 20
+            legendary: 27
+            mythic: 35
+            divine: 44
+          perfect:
+            # The ITEM's rarity
+            common: 10
+            uncommon: 14
+            rare: 20
+            epic: 30
+            legendary: 40
+            mythic: 50
+            divine: 60
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2I0YzJhZmQ1NDRkMGE2MTM5ZTZhZThlZjhmMGJmYzA5YTlmZDgzN2QwY2FkNGY1Y2QwZmU3ZjYwN2I3ZDFhMCJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvODIyODJjNmJiODM0M2UwZjBkNjFlZTA3NDdkYWRhNzUzNDRmMzMyZTlmZjBhY2FhM2FkY2RmMDkzMjFkM2RkIn19fQ=='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYjI4ZjFjMGM1MDkyZTEyZDMzNzcwZGY0NWM1ODQ1YTk2MTA4ODYwMzliMzRhYmU5M2ExNmM1ZTk0MmRmYzhlNCJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjg5Zjc1ZTBiMDAzNzhhNTgzZGJiYTcyOGRjZGM2ZTkzNDZmMzFkZDYwMWQ0NDhmM2Q2MDYxNWM3NDY1Y2MzZSJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvM2ZjZWQ3OTc3MzgyYmY3MWQ0ZWUxN2ZmNWI5MTllMGViNzk3MjA4M2M0Y2NjZmExNzVjODc1M2FlNDBiYTAwNiJ9fX0='
+    opal:
+      id: OPAL
+      symbol: ❂
+      color: '&f'
+      # This represents the pane displayed in the gemstone grinder
+      pane:
+        material: WHITE_STAINED_GLASS_PANE
+      stats:
+        type: true_defense
+        breakdown:
+          # The GEM type
+          rough:
+            # The ITEM's rarity
+            common: 1
+            uncommon: 1
+            rare: 1
+            epic: 2
+            legendary: 2
+            mythic: 3
+          flawed:
+            # The ITEM's rarity
+            common: 2
+            uncommon: 2
+            rare: 2
+            epic: 3
+            legendary: 3
+            mythic: 4
+          fine:
+            # The ITEM's rarity
+            common: 3
+            uncommon: 3
+            rare: 3
+            epic: 4
+            legendary: 4
+          flawless:
+            # The ITEM's rarity
+            common: 4
+            uncommon: 4
+            rare: 5
+            epic: 6
+            legendary: 8
+            mythic: 9
+          perfect:
+            # The ITEM's rarity
+            common: 5
+            uncommon: 6
+            rare: 7
+            epic: 9
+            legendary: 11
+            mythic: 13
+      textures:
+        rough: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTE0ZDNjNTdmODA4MjRiMzgzOWI4YjIyMGYyMTU4YmNhNTA1ZDQ5N2ZkMWM5ZTNmMjlmNDIyYjFlNjIwNmE0NSJ9fX0='
+        flawed: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWFkYzNiY2RkN2M3MDFiNjNmOGI4YjRhOTZlNDI5MzE2YTA4Mzg4NjY5ZDlhOThjMWE5ODc5MTcyOWI5NjFkZiJ9fX0='
+        fine: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWQ3OThlMjBhNDdkMjUxYTllMzNkNDAzMzI5NzNjNzE4OWFjMTU1MDc2MGJhMjVjNGI5NTZjOTE1OTM2NDU2OCJ9fX0='
+        flawless: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWQxNWVkNzBlNzIwMDQwYWQ3MzExZTY5MzU5ZGZkZjVlMTE0ZWFkZDJhNGMxZjk3MWE5NTAxMzQxYTQ1MjY0YiJ9fX0='
+        perfect: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2U1MDlmMDZiOGRjMzg0MzU4ZmYyNDcyYWI2MmNlNmZkYzJmNjQ2ZTMzOGVmZGMzYzlmYjA1ZGRjNDMxZjY0In19fQ=='
+
+# Version (don't change this)
+version: 1.3

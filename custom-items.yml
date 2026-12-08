@@ -1,0 +1,1903 @@
+# Use item ids from here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html
+
+items:
+   0:
+      material: LEATHER_HELMET
+      color: BLACK
+      name: '&5Tarantula Helmet'
+      rarity: EPIC
+      type: HELMET
+      stats:
+         health: 100
+         defense: 80
+         mana: 100
+      abilities:
+         - octodexterity
+         - spiderBulwark
+         - radioactive
+      allow-enchants: true
+      id: TARANTULA_HELMET
+   1:
+      material: LEATHER_CHESTPLATE
+      color: BLACK
+      name: '&5Tarantula Chestplate'
+      rarity: EPIC
+      type: CHESTPLATE
+      stats:
+         health: 120
+         defense: 100
+         mana: 100
+      abilities:
+         - octodexterity
+         - spiderBulwark
+         - antiToxin
+      allow-enchants: true
+      id: TARANTULA_CHESTPLATE
+   2:
+      material: LEATHER_LEGGINGS
+      color: BLACK
+      name: '&5Tarantula Leggings'
+      rarity: EPIC
+      type: LEGGINGS
+      stats:
+         health: 60
+         defense: 20
+      abilities:
+         - octodexterity
+         - spiderBulwark
+      allow-enchants: true
+      id: TARANTULA_LEGGINGS
+   3:
+      material: LEATHER_BOOTS
+      color: BLACK
+      name: '&5Tarantula Boots'
+      rarity: EPIC
+      type: BOOTS
+      stats:
+         health: 70
+         defense: 100
+         speed: 5
+         mana: 50
+      abilities:
+         - octodexterity
+         - spiderBulwark
+         - doubleJump
+      allow-enchants: true
+      id: TARANTULA_BOOTS
+   4:
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2MzM2IxZTk2YjhiYTA3OGE5MWYwMDAyZDQ5MTljNjE1NTQzY2QwOTNjMmQ3MDlkOWFlZTlmNjI2ODEzNGMyYyJ9fX0='
+      name: "&6Storm's Helmet"
+      type: HELMET
+      extra-type: DUNGEON
+      stats:
+         gearscore: 565
+         health: 180
+         defense: 80
+         mana: 400
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 4
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: STORMS_HELMET
+   5:
+      material: LEATHER_CHESTPLATE
+      color: 0x1CD4E4
+      rarity: LEGENDARY
+      name: "&6Storm's Chestplate"
+      type: CHESTPLATE
+      extra-type: DUNGEON
+      stats:
+         gearscore: 650
+         health: 260
+         defense: 120
+         mana: 250
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 4
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: STORMS_CHESTPLATE
+   6:
+      material: LEATHER_LEGGINGS
+      color: 0x1CD4E4
+      name: "&6Storm's Leggings"
+      rarity: LEGENDARY
+      type: LEGGINGS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 590
+         health: 230
+         defense: 105
+         mana: 250
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 4
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: STORMS_LEGGINGS
+   7:
+      material: LEATHER_BOOTS
+      color: 0x1CD4E4
+      name: "&6Storm's Boots"
+      rarity: LEGENDARY
+      type: BOOTS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 425
+         health: 145
+         defense: 65
+         mana: 250
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 4
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: STORMS_BOOTS
+   8:
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2VkZTk1NDliZTczZDlhOWIyMzExYjQ1ZmY4ODcxNjFmMTFiYzU2MzYxYjk4MGNmN2M3MzczN2IyMjgwNDAwNCJ9fX0='
+      name: "&6Necron's Helmet"
+      type: HELMET
+      extra-type: DUNGEON
+      stats:
+         gearscore: 484
+         strength: 40
+         crit_damage: 30
+         health: 180
+         defense: 100
+         mana: 30
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 2
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: NECRONS_HELMET
+   9:
+      material: LEATHER_CHESTPLATE
+      color: 0xE7413C
+      rarity: LEGENDARY
+      name: "&6Necron's Chestplate"
+      type: CHESTPLATE
+      extra-type: DUNGEON
+      stats:
+         gearscore: 634
+         strength: 40
+         crit_damage: 30
+         health: 260
+         defense: 140
+         mana: 10
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 2
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: NECRONS_CHESTPLATE
+   10:
+      material: LEATHER_LEGGINGS
+      color: 0xE75C3C
+      name: "&6Necron's Leggings"
+      rarity: LEGENDARY
+      type: LEGGINGS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 574
+         strength: 40
+         crit_damage: 30
+         health: 230
+         defense: 125
+         mana: 10
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 2
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: NECRONS_LEGGINGS
+   11:
+      material: LEATHER_BOOTS
+      color: 0xE76E3C
+      name: "&6Necron's Boots"
+      rarity: LEGENDARY
+      type: BOOTS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 409
+         strength: 40
+         crit_damage: 30
+         health: 145
+         defense: 85
+         mana: 10
+      abilities:
+         - witherborn
+         - witherReduction
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 2
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: NECRONS_BOOTS
+   12:
+      material: DIAMOND_SWORD
+      name: '&6Aspect of the Dragons'
+      rarity: LEGENDARY
+      type: SWORD
+      stats:
+         damage: 225
+         strength: 100
+         crit_chance: 1
+         crit_damage: 50
+      abilities:
+         - dragonRage
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: ASPECT_OF_THE_DRAGONS
+   13:
+      material: BOW
+      name: "&6Runaan's Bow"
+      rarity: LEGENDARY
+      type: Bow
+      stats:
+         damage: 160
+         strength: 50
+      abilities:
+         - tripleShot
+      allow-enchants: true
+      id: RUNAANS_BOW
+   14:
+      material: DIAMOND_SWORD
+      rarity: RARE
+      name: '&9Aspect of the End'
+      type: SWORD
+      stats:
+         damage: 100
+         strength: 100
+      abilities:
+         - instantTransmission
+      gemstones:
+         sapphire:
+            1:
+               unlocked: true
+      allow-enchants: true
+      id: ASPECT_OF_THE_END
+   15:
+      material: DIAMOND_SHOVEL
+      rarity: EPIC
+      name: '&5Aspect of the Void'
+      type: SWORD
+      stats:
+         damage: 120
+         strength: 100
+      abilities:
+         - instantTransmission
+      gemstones:
+         sapphire:
+            1:
+               unlocked: true
+      allow-enchants: true
+      id: ASPECT_OF_THE_VOID
+   16:
+      material: IRON_SWORD
+      rarity: LEGENDARY
+      name: '&6Hyperion'
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 615
+         damage: 290
+         strength: 150
+         mana: 350
+         ferocity: 30
+      abilities:
+         - hyperion
+         - witherImpact
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     sapphire:
+                        flawless: 4
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: HYPERION
+   17:
+      material: IRON_SWORD
+      rarity: LEGENDARY
+      name: '&6Valkyrie'
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 505
+         damage: 270
+         strength: 145
+         mana: 60
+         ferocity: 80
+      abilities:
+         - valkyrie
+         - witherImpact
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 2
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: VALKYRIE
+   18:
+      material: IRON_SWORD
+      rarity: LEGENDARY
+      name: '&6Scylla'
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 527
+         damage: 270
+         strength: 150
+         crit_chance: 12
+         crit_damage: 35
+         mana: 50
+         ferocity: 30
+      abilities:
+         - scylla
+         - witherImpact
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+            2:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: SCYLLA
+   19:
+      material: IRON_SWORD
+      rarity: LEGENDARY
+      name: '&6Astraea'
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 985
+         damage: 270
+         strength: 150
+         defense: 250
+         mana: 50
+         true_defense: 20
+         ferocity: 30
+      abilities:
+         - astraea
+         - witherImpact
+      gemstones:
+         defensive:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+         combat:
+            1:
+               cost:
+                  coins: 250000
+                  gems:
+                     jasper:
+                        flawless: 1
+                     sapphire:
+                        flawless: 1
+                     ruby:
+                        flawless: 1
+                     amethyst:
+                        flawless: 1
+      allow-enchants: true
+      id: ASTRAEA
+   20:
+      material: IRON_SWORD
+      rarity: LEGENDARY
+      name: "&6Necron's Blade (Unrefined)"
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 425
+         damage: 260
+         strength: 110
+         mana: 50
+         ferocity: 30
+      abilities:
+         - necronBlade
+      allow-enchants: true
+      id: NECRONS_BLADE
+   21:
+      material: DIAMOND_BOOTS
+      rarity: LEGENDARY
+      name: '&6Developer Boots'
+      type: BOOTS
+      stats:
+         health: 69420
+         defense: 69420
+         mana: 69420
+      abilities:
+         - spiderBulwark
+         - radioactive
+         - doubleJump
+      gemstones:
+         universal:
+            1:
+               unlocked: true
+            2:
+               unlocked: true
+            3:
+               unlocked: true
+            4:
+               unlocked: true
+            5:
+               unlocked: true
+      allow-enchants: true
+      id: DEVELOPER_BOOTS
+   22:
+      material: BLAZE_ROD
+      rarity: RARE
+      name: "&9Bonzo's Staff"
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 285
+         damage: 160
+         mana: 250
+      abilities:
+         - showtime
+      gemstones:
+         sapphire:
+            1:
+               unlocked: true
+      allow-enchants: true
+      id: BONZOS_STAFF
+   23:
+      material: PLAYER_HEAD
+      rarity: UNCOMMON
+      name: "&aRadiant Power Orb"
+      texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvN2FiNGM0ZDZlZTY5YmMyNGJiYTJiOGZhZjY3YjlmNzA0YTA2YjAxYWE5M2YzZWZhNmFlZjdhOTY5NmM0ZmVlZiJ9fX0="
+      abilities:
+         - radiantOrb
+      allow-enchants: false
+      id: RADIANT_POWER_ORB
+   24:
+      material: GOLDEN_SWORD
+      name: "&6Midas' Sword"
+      rarity: LEGENDARY
+      type: SWORD
+      stats:
+         damage: 150
+      abilities:
+         - swordGreed
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+         combat:
+            1:
+               cost:
+                  coins: 100000
+                  gems:
+                     jasper:
+                        fine: 40
+                     sapphire:
+                        fine: 40
+                     ruby:
+                        fine: 40
+                     amethyst:
+                        fine: 40
+      allow-enchants: true
+      id: MIDAS_SWORD
+   25:
+      material: POPPY
+      name: '&6Flower of Truth'
+      rarity: LEGENDARY
+      type: SWORD
+      extra-type: DUNGEON
+      stats:
+         gearscore: 460
+         damage: 160
+         strength: 300
+      abilities:
+         - heatSeekingRose
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: FLOWER_OF_TRUE
+   26:
+      material: EMERALD
+      name: '&5Emerald Blade'
+      rarity: EPIC
+      type: SWORD
+      stats:
+         damage: 130
+      abilities:
+         - emeraldBlade
+      allow-enchants: true
+      id: EMERALD_BLADE
+   27:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZjM3YTU5NmNkYzRiMTFhOTk0OGZmYTM4YzJhYTNjNjk0MmVmNDQ5ZWIwYTM5ODIyODFkM2E1YjVhMTRlZjZhZSJ9fX0='
+      name: '&6Protector Dragon Helmet'
+      rarity: LEGENDARY
+      material: PLAYER_HEAD
+      type: HELMET
+      stats:
+         health: 70
+         defense: 135
+      abilities:
+         - protectiveBlood
+      gemstones:
+         amethyst:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     amethyst:
+                        fine: 20
+      allow-enchants: true
+      id: PROTECTOR_DRAGON_HELMET
+   28:
+      name: '&6Protector Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      rarity: LEGENDARY
+      color: GRAY
+      type: CHESTPLATE
+      stats:
+         health: 120
+         defense: 185
+      abilities:
+         - protectiveBlood
+      gemstones:
+         amethyst:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     amethyst:
+                        fine: 20
+      allow-enchants: true
+      id: PROTECTOR_DRAGON_CHESTPLATE
+   29:
+      name: '&6Protector Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      rarity: LEGENDARY
+      color: GRAY
+      type: LEGGINGS
+      stats:
+         health: 100
+         defense: 165
+      abilities:
+         - protectiveBlood
+      gemstones:
+         amethyst:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     amethyst:
+                        fine: 20
+      allow-enchants: true
+      id: PROTECTOR_DRAGON_LEGGINGS
+   30:
+      name: '&6Protector Dragon Boots'
+      material: LEATHER_BOOTS
+      rarity: LEGENDARY
+      color: GRAY
+      type: BOOTS
+      stats:
+         health: 60
+         defense: 115
+      abilities:
+         - protectiveBlood
+      gemstones:
+         amethyst:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     amethyst:
+                        fine: 20
+      allow-enchants: true
+      id: PROTECTOR_DRAGON_BOOTS
+   31:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNTllOWU1NjAwNDEwYzFkMDI1NDQ3NGE4MWZlY2ZiMzg4NWMxY2Y2ZjUwNDE5MGQ4NTZmMGVjN2M5ZjA1NWM0MiJ9fX0='
+      name: '&6Old Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         health: 90
+         defense: 110
+      abilities:
+         - oldBlood
+      gemstones:
+         defensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 10
+                     amethyst:
+                        fine: 10
+      allow-enchants: true
+      id: OLD_DRAGON_HELMET
+   32:
+      name: '&6Old Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: GRAY
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         health: 150
+         defense: 160
+      abilities:
+         - oldBlood
+      gemstones:
+         defensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 10
+                     amethyst:
+                        fine: 10
+      allow-enchants: true
+      id: OLD_DRAGON_CHESTPLATE
+   33:
+      name: '&6Old Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: GRAY
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         health: 130
+         defense: 140
+      abilities:
+         - oldBlood
+      gemstones:
+         defensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 10
+                     amethyst:
+                        fine: 10
+      allow-enchants: true
+      id: OLD_DRAGON_LEGGINGS
+   34:
+      name: '&6Old Dragon Boots'
+      material: LEATHER_BOOTS
+      color: GRAY
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         health: 80
+         defense: 90
+      abilities:
+         - oldBlood
+      gemstones:
+         defensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 10
+                     amethyst:
+                        fine: 10
+      allow-enchants: true
+      id: OLD_DRAGON_BOOTS
+   35:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMjkyMmI1ZjhkNTU0Y2E5MjNmOTY4MzJhNWE0ZTkxNjliYzJjZGIzNjBhMmIwNmViZWMwOWI2YTZhZjQ2MThlMyJ9fX0='
+      name: '&6Unstable Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         crit_chance: 5
+         crit_damage: 15
+         health: 70
+         defense: 110
+         mana: 25
+      abilities:
+         - unstableBlood
+      gemstones:
+         offensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 10
+                     sapphire:
+                        fine: 10
+      allow-enchants: true
+      id: UNSTABLE_DRAGON_HELMET
+   36:
+      name: '&6Unstable Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: PURPLE
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         crit_chance: 5
+         crit_damage: 15
+         health: 120
+         defense: 160
+      abilities:
+         - unstableBlood
+      gemstones:
+         offensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 10
+                     sapphire:
+                        fine: 10
+      allow-enchants: true
+      id: UNSTABLE_DRAGON_CHESTPLATE
+   37:
+      name: '&6Unstable Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: PURPLE
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         crit_chance: 5
+         crit_damage: 15
+         health: 100
+         defense: 140
+      abilities:
+         - unstableBlood
+      gemstones:
+         offensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 10
+                     sapphire:
+                        fine: 10
+      allow-enchants: true
+      id: UNSTABLE_DRAGON_LEGGINGS
+   38:
+      name: '&6Unstable Dragon Boots'
+      material: LEATHER_BOOTS
+      color: PURPLE
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         crit_chance: 5
+         crit_damage: 15
+         health: 60
+         defense: 90
+      abilities:
+         - unstableBlood
+      gemstones:
+         offensive:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 10
+                     sapphire:
+                        fine: 10
+      allow-enchants: true
+      id: UNSTABLE_DRAGON_BOOTS
+   39:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWEyOTg0Y2YwN2M0OGRhOTcyNDgxNmE4ZmYwODY0YmM2OGJjZTY5NGNlOGJkNmRiMjExMmI2YmEwMzEwNzBkZSJ9fX0='
+      name: '&6Wise Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         health: 70
+         defense: 110
+         mana: 125
+      abilities:
+         - wiseBlood
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     sapphire:
+                        fine: 20
+      allow-enchants: true
+      id: WISE_DRAGON_HELMET
+   40:
+      name: '&6Wise Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: AQUA
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         health: 120
+         defense: 160
+         mana: 75
+      abilities:
+         - wiseBlood
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     sapphire:
+                        fine: 20
+      allow-enchants: true
+      id: WISE_DRAGON_CHESTPLATE
+   41:
+      name: '&6Wise Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: AQUA
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         health: 100
+         defense: 140
+         mana: 75
+      abilities:
+         - wiseBlood
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     sapphire:
+                        fine: 20
+      allow-enchants: true
+      id: WISE_DRAGON_LEGGINGS
+   42:
+      name: '&6Wise Dragon Boots'
+      material: LEATHER_BOOTS
+      color: AQUA
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         health: 60
+         defense: 90
+         mana: 75
+      abilities:
+         - wiseBlood
+      gemstones:
+         sapphire:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     sapphire:
+                        fine: 20
+      allow-enchants: true
+      id: WISE_DRAGON_BOOTS
+   43:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNWM0ODZhZjNiODgyNzY2ZTgyYTBiYzE2NjVmZjAyZWI2ZTg3M2I2ZTBkNzcxZjNhZGFiYzc1OWI3MjAyMjZhIn19fQ=='
+      name: '&6Young Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         health: 70
+         defense: 110
+         speed: 20
+      abilities:
+         - youngBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: YOUNG_DRAGON_HELMET
+   44:
+      name: '&6Young Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: WHITE
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         health: 120
+         defense: 160
+         speed: 20
+      abilities:
+         - youngBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: YOUNG_DRAGON_CHESTPLATE
+   45:
+      name: '&6Young Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: WHITE
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         health: 100
+         defense: 140
+         speed: 20
+      abilities:
+         - youngBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: YOUNG_DRAGON_LEGGINGS
+   46:
+      name: '&6Young Dragon Boots'
+      material: LEATHER_BOOTS
+      color: WHITE
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         health: 60
+         defense: 90
+         speed: 20
+      abilities:
+         - youngBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: YOUNG_DRAGON_BOOTS
+   47:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZWZkZTA5NjAzYjAyMjViOWQyNGE3M2EwZDNmM2UzYWYyOTA1OGQ0NDhjY2Q3Y2U1YzY3Y2QwMmZhYjBmZjY4MiJ9fX0='
+      name: '&6Strong Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         strength: 25
+         health: 70
+         defense: 110
+      abilities:
+         - strongBlood
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: STRONG_DRAGON_HELMET
+   48:
+      name: '&6Strong Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: RED
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         strength: 25
+         health: 120
+         defense: 160
+      abilities:
+         - strongBlood
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: STRONG_DRAGON_CHESTPLATE
+   49:
+      name: '&6Strong Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: ORANGE
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         strength: 25
+         health: 100
+         defense: 140
+      abilities:
+         - strongBlood
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: STRONG_DRAGON_LEGGINGS
+   50:
+      name: '&6Strong Dragon Boots'
+      material: LEATHER_BOOTS
+      color: YELLOW
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         strength: 25
+         health: 60
+         defense: 90
+      abilities:
+         - strongBlood
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allow-enchants: true
+      id: STRONG_DRAGON_BOOTS
+   51:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNzU1OGVmYmU2Njk3NjA5OWNmZDYyNzYwZDllMDUxNzBkMmJiOGY1MWU2ODgyOWFiOGEwNTFjNDhjYmM0MTVjYiJ9fX0='
+      name: '&6Superior Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         strength: 10
+         crit_chance: 2
+         crit_damage: 10
+         health: 90
+         defense: 130
+         speed: 3
+         mana: 25
+      abilities:
+         - superiorBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: SUPERIOR_DRAGON_HELMET
+   52:
+      name: '&6Superior Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: YELLOW
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         strength: 10
+         crit_chance: 2
+         crit_damage: 10
+         health: 150
+         defense: 190
+         speed: 3
+         mana: 25
+      abilities:
+         - superiorBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: SUPERIOR_DRAGON_CHESTPLATE
+   53:
+      name: '&6Superior Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: YELLOW
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         strength: 10
+         crit_chance: 2
+         crit_damage: 10
+         health: 130
+         defense: 170
+         speed: 3
+         mana: 25
+      abilities:
+         - superiorBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: SUPERIOR_DRAGON_LEGGINGS
+   54:
+      name: '&6Superior Dragon Boots'
+      material: LEATHER_BOOTS
+      color: 0xCC3300
+      rarity: LEGENDARY
+      type: BOOTS
+      stats:
+         strength: 10
+         crit_chance: 2
+         crit_damage: 10
+         health: 80
+         defense: 110
+         speed: 3
+         mana: 25
+      abilities:
+         - superiorBlood
+      gemstones:
+         combat:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 5
+                     sapphire:
+                        fine: 5
+                     ruby:
+                        fine: 5
+                     amethyst:
+                        fine: 5
+      allow-enchants: true
+      id: SUPERIOR_DRAGON_BOOTS
+   55:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDEzYWQ0ZmE0ODExOGQxMGExZWY0MmZkNmQ1ODU0NzIyMDNiZDg4YTk4YTA4N2FiNDMxODJhYTA0OTNlYTg0MiJ9fX0='
+      name: '&6Holy Dragon Helmet'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      type: HELMET
+      stats:
+         health: 110
+         defense: 110
+      abilities:
+         - holyBlood
+      gemstones:
+         ruby:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 20
+      allow-enchants: true
+      id: HOLY_DRAGON_HELMET
+   56:
+      name: '&6Holy Dragon Chestplate'
+      material: LEATHER_CHESTPLATE
+      color: 0x47D147
+      rarity: LEGENDARY
+      type: CHESTPLATE
+      stats:
+         health: 180
+         defense: 160
+      abilities:
+         - holyBlood
+      gemstones:
+         ruby:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 20
+      allow-enchants: true
+      id: HOLY_DRAGON_CHESTPLATE
+   57:
+      name: '&6Holy Dragon Leggings'
+      material: LEATHER_LEGGINGS
+      color: 0x47D147
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         health: 155
+         defense: 140
+      abilities:
+         - holyBlood
+      gemstones:
+         ruby:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 20
+      allow-enchants: true
+      id: HOLY_DRAGON_LEGGINGS
+   58:
+      name: '&6Holy Dragon Boots'
+      material: LEATHER_BOOTS
+      color: 0x47D147
+      rarity: LEGENDARY
+      type: LEGGINGS
+      stats:
+         health: 100
+         defense: 90
+      abilities:
+         - holyBlood
+      gemstones:
+         ruby:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 20
+      allow-enchants: true
+      id: HOLY_DRAGON_BOOTS
+   59:
+      name: '&5Leaping Sword'
+      material: GOLDEN_SWORD
+      rarity: EPIC
+      type: SWORD
+      stats:
+         damage: 150
+         strength: 100
+         crit_damage: 25
+      abilities:
+         - leap
+      allow-enchants: true
+      id: LEAPING_SWORD
+   60:
+      name: '&6Pigman Sword'
+      material: GOLDEN_SWORD
+      rarity: LEGENDARY
+      type: SWORD
+      stats:
+         damage: 200
+         strength: 100
+         crit_chance: 5
+         crit_damage: 30
+         mana: 300
+      abilities:
+         - burningSouls
+      allow-enchants: true
+      id: PIGMAN_SWORD
+   61:
+      name: '&9Edible Mace'
+      material: MUTTON
+      rarity: RARE
+      type: SWORD
+      stats:
+         damage: 125
+         strength: 25
+      abilities:
+         - meSmashHead
+      allow-enchants: true
+      id: EDIBLE_MACE
+   62:
+      name: '&5Armor of Magma Helmet'
+      material: LEATHER_HELMET
+      rarity: EPIC
+      color: 0xFF9300
+      type: HELMET
+      stats:
+         health: 50
+         defense: 15
+      abilities:
+         - absorb
+      allow-enchants: true
+      id: ARMOR_OF_MAGMA_HELMET
+   63:
+      name: '&5Armor of Magma Chestplate'
+      material: LEATHER_CHESTPLATE
+      rarity: EPIC
+      color: 0xFF9300
+      type: CHESTPLATE
+      stats:
+         health: 100
+         defense: 30
+      abilities:
+         - absorbChestplate
+      allow-enchants: true
+      id: ARMOR_OF_MAGMA_CHESTPLATE
+   64:
+      name: '&5Armor of Magma Leggings'
+      material: LEATHER_LEGGINGS
+      rarity: EPIC
+      color: 0xFF9300
+      type: LEGGINGS
+      stats:
+         health: 75
+         defense: 25
+      abilities:
+         - absorb
+      allow-enchants: true
+      id: ARMOR_OF_MAGMA_LEGGINGS
+   65:
+      name: '&5Armor of Magma Boots'
+      material: LEATHER_BOOTS
+      rarity: EPIC
+      color: 0xFF9300
+      type: BOOTS
+      stats:
+         health: 45
+         defense: 15
+      abilities:
+         - absorb
+      allow-enchants: true
+      id: ARMOR_OF_MAGMA_BOOTS
+   66:
+      name: '&5Hot Potato Book'
+      material: BOOK
+      rarity: EPIC
+      enchant-glow: true
+      abilities:
+         - hotPotatoBook
+      id: HOT_POTATO_BOOK
+   67:
+      name: '&5Fuming Potato Book'
+      material: BOOK
+      rarity: EPIC
+      enchant-glow: true
+      extra-type: DUNGEON
+      abilities:
+         - fumingPotatoBook
+      id: FUMING_POTATO_BOOK
+   68:
+      name: '&5Treecapitator'
+      material: GOLDEN_AXE
+      rarity: EPIC
+      type: AXE
+      abilities:
+         - treecapitator
+      id: TREECAPITATOR
+   69:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYWFjMTVmNmZjZjJjZTk2M2VmNGNhNzFmMWE4Njg1YWRiOTdlYjc2OWUxZDExMTk0Y2JiZDJlOTY0YTg4OTc4YyJ9fX0='
+      name: '&6Gemstones'
+      material: PLAYER_HEAD
+      rarity: LEGENDARY
+      abilities:
+         - gemstoneMenu
+      id: GEMSTONE_MENU
+   70:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvOWI4YWY1MmVmMmY3MmMzYmY1ZWNlNmU3MGE4MmYxMzcxOTU5Y2UzZmNiNzM2YzUwMDMwNWNhZGRjNTA1YzVlMiJ9fX0='
+      name: '&5Shadow Assassin Helmet'
+      material: PLAYER_HEAD
+      rarity: EPIC
+      type: HELMET
+      extra-type: DUNGEON
+      stats:
+         gearscore: 370
+         health: 160
+         defense: 70
+         strength: 25
+         speed: 7
+         crit_damage: 25
+      abilities:
+         - shadowAssassin
+         - shadowAssassinHelmet
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allows-enchants: true
+      id: SHADOW_ASSASSIN_HELMET
+   71:
+      name: '&5Shadow Assassin Chestplate'
+      material: LEATHER_CHESTPLATE
+      rarity: EPIC
+      color: 0x000000
+      type: CHESTPLATE
+      extra-type: DUNGEON
+      stats:
+         gearscore: 530
+         health: 240
+         defense: 110
+         strength: 25
+         speed: 7
+         crit_damage: 25
+      abilities:
+         - shadowAssassin
+         - shadowAssassinChestplate
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allows-enchants: true
+      id: SHADOW_ASSASSIN_CHESTPLATE
+   72:
+      name: '&5Shadow Assassin Leggings'
+      material: LEATHER_LEGGINGS
+      rarity: EPIC
+      color: 0x000000
+      type: LEGGINGS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 470
+         health: 210
+         defense: 95
+         strength: 25
+         speed: 7
+         crit_damage: 25
+      abilities:
+         - shadowAssassin
+         - shadowAssassinLeggings
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allows-enchants: true
+      id: SHADOW_ASSASSIN_LEGGINGS
+   73:
+      name: '&5Shadow Assassin Boots'
+      material: LEATHER_BOOTS
+      rarity: EPIC
+      color: 0x000000
+      type: BOOTS
+      extra-type: DUNGEON
+      stats:
+         gearscore: 305
+         health: 125
+         defense: 55
+         strength: 25
+         speed: 7
+         crit_damage: 25
+      abilities:
+         - shadowAssassin
+         - shadowAssassinBoots
+      gemstones:
+         jasper:
+            1:
+               cost:
+                  coins: 50000
+                  gems:
+                     jasper:
+                        fine: 20
+      allows-enchants: true
+      id: SHADOW_ASSASSIN_BOOTS
+   74:
+      texture: 'eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzMzMDgxY2FiY2IxMzg1OTViMDRmMmI3OGY3ZDBkMzNmN2EzZjhkNDUxYzY1OThkMmZkYmI5OTQwYThiNGYwNSJ9fX0='
+      name: '&5Mastiff Crown'
+      material: PLAYER_HEAD
+      rarity: EPIC
+      type: HELMET
+      stats:
+         health: 500
+         defense: -1000000
+         mana: 125
+      abilities:
+         - absoluteUnit
+      gemstones:
+         ruby:
+            1:
+               unlocked: true
+            2:
+               unlocked: true
+            3:
+               cost:
+                  coins: 5000
+                  gems:
+                     ruby:
+                        fine: 1
+            4:
+               cost:
+                  coins: 20000
+                  gems:
+                     ruby:
+                        fine: 4
+            5:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 16
+   75:
+      name: '&5Mastiff Chestplate'
+      material: GOLDEN_CHESTPLATE
+      rarity: EPIC
+      type: CHESTPlATE
+      stats:
+         health: 500
+         defense: -1000000
+      abilities:
+         - absoluteUnit
+      gemstones:
+         ruby:
+            1:
+               unlocked: true
+            2:
+               unlocked: true
+            3:
+               cost:
+                  coins: 5000
+                  gems:
+                     ruby:
+                        fine: 1
+            4:
+               cost:
+                  coins: 20000
+                  gems:
+                     ruby:
+                        fine: 4
+            5:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 16
+   76:
+      name: '&5Mastiff Leggings'
+      material: DIAMOND_LEGGINGS
+      rarity: EPIC
+      type: LEGGINGS
+      stats:
+         health: 500
+         defense: -1000000
+      abilities:
+         - absoluteUnit
+      gemstones:
+         ruby:
+            1:
+               unlocked: true
+            2:
+               unlocked: true
+            3:
+               cost:
+                  coins: 5000
+                  gems:
+                     ruby:
+                        fine: 1
+            4:
+               cost:
+                  coins: 20000
+                  gems:
+                     ruby:
+                        fine: 4
+            5:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 16
+   77:
+      name: '&5Mastiff Boots'
+      material: DIAMOND_BOOTS
+      rarity: EPIC
+      type: BOOTS
+      stats:
+         health: 500
+         defense: -1000000
+         mana: 25
+      abilities:
+         - absoluteUnit
+      gemstones:
+         ruby:
+            1:
+               unlocked: true
+            2:
+               unlocked: true
+            3:
+               cost:
+                  coins: 5000
+                  gems:
+                     ruby:
+                        fine: 1
+            4:
+               cost:
+                  coins: 20000
+                  gems:
+                     ruby:
+                        fine: 4
+            5:
+               cost:
+                  coins: 50000
+                  gems:
+                     ruby:
+                        fine: 16
+   78:
+      name: '&fRogue Sword'
+      material: GOLDEN_SWORD
+      rarity: COMMON
+      type: SWORD
+      stats:
+         damage: 20
+      abilities:
+         - speedBoost
+
+# Version (don't change this)
+version: 1.3
